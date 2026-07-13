@@ -1,0 +1,5 @@
+Kopiere diese Zeilen in eine Datei ".env.local" im Projekt-Root (wird nicht committet):
+
+NEXT_PUBLIC_SANITY_PROJECT_ID=dein-projekt-id
+NEXT_PUBLIC_SANITY_DATASET=production
+NEXT_PUBLIC_SANITY_API_VERSION=2024-06-01
